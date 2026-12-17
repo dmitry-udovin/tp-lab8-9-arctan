@@ -39,6 +39,7 @@ def check(name):passed.append(name);print('PASS',name,flush=True)
 def screenshot(name):
  with (SHOTS/name).open('wb') as f:subprocess.run([ADB,'exec-out','screencap','-p'],stdout=f,check=True)
 def history():
+ time.sleep(0.5)
  xml=shell('run-as',PKG,'cat','shared_prefs/arctan_history.xml')
  for x in ET.fromstring(xml):
   if x.get('name')=='calculations':return json.loads(x.text)

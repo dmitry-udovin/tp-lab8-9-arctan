@@ -1,0 +1,9 @@
+{
+  "build": "Gradle 8.10.2, AGP 8.7.3, assembleDebug и lintDebug: BUILD SUCCESSFUL; подписанный APK установлен.",
+  "emulator": "AOSP Android 15/API 35, x86_64, KVM; 1080×1920, плотность 320, GPU off.",
+  "unit_assertions": 425,
+  "ui_tests": [
+    "Вычисления 0, 1, −1; радианы/градусы; ошибки пустого ввода, текста, NaN и переполнения; ввод 0,5 и 1e3; Spinner; выключенный CheckBox не добавляет запись; сохранение расчёта x=3; переход в историю жестом.",
+    "SharedPreferences: история подтверждена после перезапуска процесса."
+  ]
+}
